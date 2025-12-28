@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00ADB5"  # A sharp Cyan for the "Tech" look
+backgroundColor = "#222831"  # Deep dark grey
+secondaryBackgroundColor = "#393E46"  # Lighter grey for the chat bubbles
+textColor = "#EEEEEE"
+font = "sans serif"
